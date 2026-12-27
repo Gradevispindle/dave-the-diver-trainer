@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gradevispindle.github.io/dave-the-diver-trainer/sitemap.xml
